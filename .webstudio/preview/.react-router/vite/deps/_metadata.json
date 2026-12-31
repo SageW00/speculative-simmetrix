@@ -1,0 +1,163 @@
+{
+  "hash": "855cece1",
+  "configHash": "05a9377c",
+  "lockfileHash": "0b6b09a1",
+  "browserHash": "dc2b546d",
+  "optimized": {
+    "react": {
+      "src": "../../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "2b27e8bc",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../../node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "605a45f6",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "6468f9b3",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../../node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "43a09ef6",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "d2bc2b59",
+      "needsInterop": true
+    },
+    "react-router": {
+      "src": "../../../node_modules/react-router/dist/development/index.mjs",
+      "file": "react-router.js",
+      "fileHash": "7fd58ee5",
+      "needsInterop": false
+    },
+    "react-router/dom": {
+      "src": "../../../node_modules/react-router/dist/development/dom-export.mjs",
+      "file": "react-router_dom.js",
+      "fileHash": "a0ec4e91",
+      "needsInterop": false
+    },
+    "@webstudio-is/react-sdk": {
+      "src": "../../../node_modules/@webstudio-is/react-sdk/lib/index.js",
+      "file": "@webstudio-is_react-sdk.js",
+      "fileHash": "0c6e7b9f",
+      "needsInterop": false
+    },
+    "@webstudio-is/react-sdk/runtime": {
+      "src": "../../../node_modules/@webstudio-is/react-sdk/lib/runtime.js",
+      "file": "@webstudio-is_react-sdk_runtime.js",
+      "fileHash": "a866e794",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk": {
+      "src": "../../../node_modules/@webstudio-is/sdk/lib/index.js",
+      "file": "@webstudio-is_sdk.js",
+      "fileHash": "71eab758",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk-components-react-router": {
+      "src": "../../../node_modules/@webstudio-is/sdk-components-react-router/lib/components.js",
+      "file": "@webstudio-is_sdk-components-react-router.js",
+      "fileHash": "87cb4f28",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk-components-react/components": {
+      "src": "../../../node_modules/@webstudio-is/sdk-components-react/lib/components.js",
+      "file": "@webstudio-is_sdk-components-react_components.js",
+      "fileHash": "acfea5df",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk/form": {
+      "src": "../../../node_modules/@webstudio-is/sdk/lib/form/index.js",
+      "file": "@webstudio-is_sdk_form.js",
+      "fileHash": "4d91e7bd",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk/form/server": {
+      "src": "../../../node_modules/@webstudio-is/sdk/lib/form/server.js",
+      "file": "@webstudio-is_sdk_form_server.js",
+      "fileHash": "6b246513",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk/protected-resource-fetch": {
+      "src": "../../../node_modules/@webstudio-is/sdk/lib/protected-resource-fetch.js",
+      "file": "@webstudio-is_sdk_protected-resource-fetch.js",
+      "fileHash": "b1db631e",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk/protected-resource-fetch-node": {
+      "src": "../../../node_modules/@webstudio-is/sdk/lib/protected-resource-fetch-node.js",
+      "file": "@webstudio-is_sdk_protected-resource-fetch-node.js",
+      "fileHash": "130fa338",
+      "needsInterop": false
+    },
+    "@webstudio-is/sdk/runtime": {
+      "src": "../../../node_modules/@webstudio-is/sdk/lib/runtime.js",
+      "file": "@webstudio-is_sdk_runtime.js",
+      "fileHash": "1d89b781",
+      "needsInterop": false
+    },
+    "@webstudio-is/wsauth": {
+      "src": "../../../node_modules/@webstudio-is/wsauth/lib/index.js",
+      "file": "@webstudio-is_wsauth.js",
+      "fileHash": "63aee869",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-H4QHRUAL": {
+      "file": "chunk-H4QHRUAL.js"
+    },
+    "chunk-ISZYBUCN": {
+      "file": "chunk-ISZYBUCN.js"
+    },
+    "chunk-FHCZIM2V": {
+      "file": "chunk-FHCZIM2V.js"
+    },
+    "chunk-E6DCNVC7": {
+      "file": "chunk-E6DCNVC7.js"
+    },
+    "chunk-4BMNTWQ7": {
+      "file": "chunk-4BMNTWQ7.js"
+    },
+    "chunk-P55XRJI7": {
+      "file": "chunk-P55XRJI7.js"
+    },
+    "chunk-TKU3OHTL": {
+      "file": "chunk-TKU3OHTL.js"
+    },
+    "chunk-MFAAUBTS": {
+      "file": "chunk-MFAAUBTS.js"
+    },
+    "chunk-SF2WPG7Z": {
+      "file": "chunk-SF2WPG7Z.js"
+    },
+    "chunk-VY2VITKR": {
+      "file": "chunk-VY2VITKR.js"
+    },
+    "chunk-L3ZORRRN": {
+      "file": "chunk-L3ZORRRN.js"
+    },
+    "chunk-NG7P5D2B": {
+      "file": "chunk-NG7P5D2B.js"
+    },
+    "chunk-2W2TM2HX": {
+      "file": "chunk-2W2TM2HX.js"
+    },
+    "chunk-6G433XVO": {
+      "file": "chunk-6G433XVO.js"
+    },
+    "chunk-NX6RP7CP": {
+      "file": "chunk-NX6RP7CP.js"
+    }
+  }
+}
